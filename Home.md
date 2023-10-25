@@ -1,1 +1,1 @@
-Welcome to the embassy-os wiki!
+Welcome to the start-os wiki!
